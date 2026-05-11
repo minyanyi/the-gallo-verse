@@ -244,7 +244,7 @@ line1_x_p = 0
 #Stars
 x_lam = random.randrange(10, 50)
 y_lam = random.randrange(10, 50)
-size_lam = random.randrange(1, 3)
+size_lam = random.randrange(3, 5)
 
 #Stars' Colour
 white_r_lam = 255
@@ -936,6 +936,17 @@ while running:
     #Jaden Lam-------------------------------------------------------------------------------
     x = 640 * 4
     y = 0
+    width = 640
+    height = 480
+
+    white_r_lam = 255
+    white_g_lam = 255
+    white_b_lam = 255
+    blue_g_lam = 200
+    blue_b_lam = 255
+    red_r_lam = 255
+    yellow_r_lam = 255
+    yellow_g_lam = 255
     
     #Star Blinking
     blink_lam = random.randrange(1, 16)
@@ -955,6 +966,11 @@ while running:
 
     #Space Ship
     tri_x_lam += 2
+    if tri_x_lam > width:
+        tri_x_lam = -100
+        tri_r_lam = 255
+        tri_g_lam = 255
+        tri_b_lam = 255
     if tri_r_lam != 0:
         tri_r_lam -= 1
         tri_g_lam -= 1
